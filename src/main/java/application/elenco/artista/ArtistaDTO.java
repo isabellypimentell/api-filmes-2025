@@ -5,3 +5,4 @@ public record ArtistaDTO(long id, String nome) {
         this(dados.getId(), dados.getNome());
     }
 }
+

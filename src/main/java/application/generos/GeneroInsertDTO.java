@@ -5,3 +5,4 @@ public record GeneroInsertDTO(String nome) {
         this(dados.getNome());
     }
 }
+

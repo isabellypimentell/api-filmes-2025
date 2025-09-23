@@ -31,3 +31,4 @@ public class Artista {
         this.setNome(dados.nome());
     }
 }
+
