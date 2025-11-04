@@ -1,0 +1,42 @@
+POST http://localhost:8080/auth
+Content-Type: application/json
+
+{
+  "nomeDeUsuario": "admin",
+  "senha": "1234"
+}
+
+### 2️⃣ Criar nova aferição (usar token do login)
+# Copie o token retornado do login e cole no lugar de <TOKEN>
+POST http://localhost:8080/afericoes
+Content-Type: application/json
+Authorization: Bearer <TOKEN>
+
+{
+  "id_sensor": "sensor1",
+  "unidade": "ºC",
+  "valor": "23.5"
+}
+
+### 3️⃣ Listar todas as aferições (GET)
+GET http://localhost:8080/afericoes
+Authorization: Bearer <TOKEN>
+
+### 4️⃣ Buscar aferição por ID (GET)
+GET http://localhost:8080/afericoes/1
+Authorization: Bearer <TOKEN>
+
+### 5️⃣ Atualizar aferição (PUT)
+PUT http://localhost:8080/afericoes/1
+Content-Type: application/json
+Authorization: Bearer <TOKEN>
+
+{
+  "id_sensor": "sensor1",
+  "unidade": "ºC",
+  "valor": "24.0"
+}
+
+### 6️⃣ Deletar aferição (DELETE)
+DELETE http://localhost:8080/afericoes/1
+Authorization: Bearer <TOKEN>
